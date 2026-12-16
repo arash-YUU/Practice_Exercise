@@ -1,0 +1,30 @@
+Week 9 Exercise 2 — Bean & Brew Data Modeling
+
+Task 1.1 — Planning table
+Sheet       | Type   | One row represents                 | Key
+FactSales   | Data   | One product line on one order      | Order ID + Line Number
+FactTargets | Data   | One revenue target per store/month | Store Code + Month Start
+DimStore    | Lookup | One store                         | store_cd
+DimProduct  | Lookup | One product                       | Product ID
+DimCategory | Lookup | One product category              | Category ID
+DimEmployee | Lookup | One employee                      | emp_id
+DimDate     | Lookup | One calendar day                  | Date
+
+Task 1.2 — Schema plan
+Store, Product, Employee and Date filter Sales. Category filters Product.
+Store and Date also filter Targets. Sales and Targets have no direct link.
+
+Predictions
+2.3. Order Date Time has a time part, so it will not match the Date lookup unless I remove the time.
+3.3. Store Code repeats in both tables, so Power BI would suggest many-to-many. I expect the shared Store and Date tables to give the right filter context.
+3.4. Adding the Employee-to-Store link creates a second route from Store to Sales if both paths can filter Sales. Power BI may reject it or leave it inactive.
+3.5. With Single direction, Kendall Square should leave Product Count at 15. A filter from Store reaches Sales but cannot travel back up to Product.
+4.2. Month names should sort alphabetically first. Sorting by Month Number should show January through June in order.
+4.3. The card should add up the ratings and show 60.4 at first. Average should show about 4.3.
+
+Reflection
+1. FactTargets holds a number we want to report for each store and month. A lookup table describes something and has one row for each key. The number of rows does not decide the table type.
+2. Sales has order-line granularity, and Targets has store-month granularity. A direct store link would join repeating keys at different levels. Shared Store and Date lookups let each table stay at its own level while they respond to the same filters.
+3. Store filters Sales, but the Single relationship only lets Product filter Sales. Product Count still counts all 15 products. Setting every link to Both can create more than one route for filters and make results confusing.
+4. Sales without a matching employee would show up under a blank employee. E00 gives those sales the Mobile App label and keeps them visible in the report.
+5. Line Total uses quantity and price from one sales row. Revenue vs Target % must divide the total sales by the total target for whatever store and date the report is showing. A measure recalculates that percentage when the filters change.

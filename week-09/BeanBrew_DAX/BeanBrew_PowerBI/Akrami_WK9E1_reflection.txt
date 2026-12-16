@@ -1,0 +1,9 @@
+1. Power Query saves the cleaning rules as Applied Steps. When I click Refresh, Power BI runs the same steps on the latest workbook, so I do not have to fix the same issues by hand.
+
+2. Removing the comp rows would lower the items sold total, while revenue would stay the same. Replacing comp with zero is more honest because those items still went out to customers and brought in no revenue.
+
+3. Sum adds up the OrderID numbers, which are identifiers and do not measure how many orders were placed. Count counts every sales line, including repeats of the same order. Count (Distinct) counts each OrderID once, giving 560 orders.
+
+4. Month Name is text, so alphabetical sorting puts April before February and January. Sort by column uses the matching MonthNo to put the month names in calendar order.
+
+5. The relationship on ProductID connects Products to Sales. Selecting Hot Coffee filters Sales to the matching product IDs, which changes the revenue card to $3,092.50.
