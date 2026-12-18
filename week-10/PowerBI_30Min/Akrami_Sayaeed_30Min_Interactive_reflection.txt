@@ -1,0 +1,30 @@
+Predictions
+1. I think February had the most orders.
+2. I think February made the most revenue because it had the most orders.
+3. I think the South caused the increase in March.
+4. I don't think Water Bottle will make the top three because it costs less. I think Monitor will come second.
+5. I think Laptop will still be first in the West.
+
+Time finished: 10:49 AM
+
+Reflection
+
+1. Your Task 2 prediction: February had the most orders but the lowest revenue. Explain why, using what you saw on the pie chart or the Top 3 chart.
+
+I thought more orders meant more revenue. Laptops alone made $60,562.50, so a few big laptop orders can bring in more than a lot of smaller orders.
+
+2. What is the difference between clicking the South bar and ticking South in the slicer? When would you want each one?
+
+I'd click the South bar for a quick look at the charts on that page. I'd use the slicer to keep South selected when I switch pages.
+
+3. Why is a line chart a better choice than a pie chart for Revenue by Month?
+
+I can see revenue drop in February and go back up in March. A pie chart only shows each month's share of the total.
+
+4. In the West, Desk Chair beat Laptop. What does that tell a West region lead that the all-regions Top 3 chart hides?
+
+Laptop came first overall, but Desk Chair made $876.25 more than Laptop in the West. The West team would miss that if they only looked at the overall ranking.
+
+5. Read your two headers as if you had never seen the report. Does each one tell you what the page is for? What would you change?
+
+Yes, both headers tell me what I'm looking at and how to filter it. I'd keep them the same.

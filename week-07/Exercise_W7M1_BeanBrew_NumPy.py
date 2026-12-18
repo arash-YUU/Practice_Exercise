@@ -19,7 +19,7 @@ for row in cups:
 for row in cups:
     for value in row:
         print(value)
-
+ 
 
 heading = "Task 1.2 Join and stack the store data"
 print(f"\n{heading}\n{'-' * len(heading)}")
