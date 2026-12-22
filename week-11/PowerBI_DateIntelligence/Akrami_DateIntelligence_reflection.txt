@@ -1,0 +1,27 @@
+Predictions
+
+1. I expect 48 rows because each order has a different date.
+2. I expect 730 days. December 29, 2025 should be in FY2026.
+3. I think 2025 revenue will be lower by ship date because a late December order could ship in January.
+4. January 2026 YTD should be $1,350. Fiscal YTD should be higher because it includes the months since July.
+5. I expect blanks for 2025 because there are no 2024 sales.
+6. I expect a solid line because Ship Date is a separate table with its own relationship.
+
+Reflection
+
+1. Name two things your Date table can do that the Auto date/time hierarchy cannot.
+I can group sales by fiscal year and separate weekends from weekdays.
+
+2. Why must a date table contain every day in the range, including days with no orders? What could go wrong with time intelligence otherwise?
+The calendar needs every day so Power BI can compare complete periods. Missing dates could leave days out of a comparison with last year.
+
+3. In your own words, what do ALL('Date') and MAX('Date'[Date]) each do in the hard-way YTD formula?
+ALL removes the date filters so I can include earlier months. MAX gives me the last date in the current cell so I know where to stop.
+
+4. USERELATIONSHIP or a role-playing table: which would you choose for a report with order, ship and invoice dates, and why?
+I would use a separate date table for each one. That way I could filter by ship month and order month without writing a new measure each time.
+
+5. The director asks for “revenue by hour of the day”. Where would that column go, and why not in the Date table? (Guide 2.A.7)
+I would add the hour to SalesData because orders on the same day can happen at different times. I would need the order times first because this file only gives dates.
+
+Finished at 11:29 AM
